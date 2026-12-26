@@ -11,7 +11,7 @@ A **data analyst** project that answers business questions about a two-year e-co
 | 1 | How is revenue trending month by month? | aggregation, `LAG` for MoM growth, running YTD total | [`sql/01_monthly_revenue.sql`](sql/01_monthly_revenue.sql) |
 | 2 | What are the top products in each category? | `DENSE_RANK`, share of category with window `SUM` | [`sql/02_top_products_by_category.sql`](sql/02_top_products_by_category.sql) |
 | 3 | Do customers come back after their first order? | cohort analysis, `DATEDIFF` | [`sql/03_cohort_retention.sql`](sql/03_cohort_retention.sql) |
-| 4 | Who are our best customers, and who is at risk? | RFM scoring with `NTILE`, `CASE` segmentation | [`sql/04_rfm_segments.sql`](sql/04_rfm_segments.sql) |
+| 4 | Who are our best customers, and who is at risk? | RFM scoring with tie-safe thresholds, `CASE` segmentation | [`sql/04_rfm_segments.sql`](sql/04_rfm_segments.sql) |
 | 5 | Which acquisition channels bring the most valuable customers? | `LEFT JOIN`, revenue per customer, repeat rate | [`sql/05_channel_performance.sql`](sql/05_channel_performance.sql) |
 | 6 | How does revenue split by category and region? | pivot with `FILTER`, share of total | [`sql/06_category_region_mix.sql`](sql/06_category_region_mix.sql) |
 
